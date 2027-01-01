@@ -4,9 +4,13 @@ A model satellite and its ground station, built with two Arduino boards that tal
 LoRa. The satellite measures temperature, humidity and distance. The ground station passes
 the data to a computer, where you see it live and control the satellite.
 
-[![Watch the demo video](docs/images/video.jpg)](docs/demo.mp4)
 
-*Demo of version 4, 4 min 51 s. Music only, with English captions. Click the image to open it. [Captions as text](docs/demo.srt).*
+
+https://github.com/user-attachments/assets/52fb1e90-e5d2-4298-a97d-463fa31e5ff2
+
+
+
+*Demo of version 4, 4 min 51 s. Music only, with English captions. [Captions as text](docs/demo.srt).*
 
 We built it in the first year of our engineering degree, for a class project that started in
 September 2025 and that we handed in in January 2026. All the parts come from an Arduino
