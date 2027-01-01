@@ -1,0 +1,6 @@
+# Install with: pip install -r requirements.txt
+cartopy>=0.23
+matplotlib>=3.8
+numpy>=1.26
+pyserial>=3.5
+pytest>=8
