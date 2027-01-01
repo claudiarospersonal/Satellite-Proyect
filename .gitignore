@@ -1,0 +1,13 @@
+# Personal files of Claude Code
+CLAUDE.local.md
+.claude/
+
+# Virtual environment
+.venv/
+
+# Files that Python creates when it runs
+__pycache__/
+.pytest_cache/
+
+# Event log that the interface writes
+events.log
